@@ -6,6 +6,16 @@ All notable changes to `phil/paged-media` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.3-alpha - 2026-12-08
+
+### Changed
+
+- Requires `phil/url` 0.1.6-alpha, released beside this version; earlier versions are no longer accepted.
+- The Gotenberg client writes its `multipart/form-data` requests with `symfony/mime`, now required, in place of its own
+  encoder: each field now carries `Content-Type: text/plain; charset=utf-8` and every part
+  `Content-Transfer-Encoding: 8bit`, which Gotenberg ignores, and the boundary is the one Symfony Mime draws. A file on
+  disk is still read in chunks as the request is sent, never whole in memory.
+
 ## 0.1.2-alpha - 2026-12-01
 
 ### Changed
