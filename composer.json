@@ -28,13 +28,13 @@
         "ext-mbstring": "*",
         "ext-uri": "*",
         "ext-zlib": "*",
-        "phil/url": "^0.1.6@dev",
-        "symfony/mime": "^8.2"
+        "phil/url": "^0.2@dev",
+        "symfony/mime": "^8.2.2"
     },
     "require-dev": {
         "ext-openssl": "*",
         "phpunit/phpunit": "^13.4",
-        "symfony/http-client": "^8.2",
+        "symfony/http-client": "^8.2.2",
         "symfony/http-client-contracts": "^3.8"
     },
     "suggest": {
