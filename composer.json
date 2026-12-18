@@ -28,7 +28,7 @@
         "ext-mbstring": "*",
         "ext-uri": "*",
         "ext-zlib": "*",
-        "phil/url": "^0.2@dev",
+        "phil/url": "^0.2@dev || ^0.3@dev",
         "symfony/mime": "^8.2.2"
     },
     "require-dev": {
@@ -54,7 +54,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-main": "0.1.x-dev"
+            "dev-main": "0.2.x-dev"
         }
     }
 }
