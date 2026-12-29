@@ -6,6 +6,20 @@ All notable changes to `phil/paged-media` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.2-alpha - 2026-12-29
+
+### Changed
+
+- The documentation asks for Gotenberg 9.13.0 at least: before it, a crafted document could make the server call
+  addresses of its choice. Update your server.
+- The development requirements name `phil/bench`, which runs the benchmarks.
+
+### Fixed
+
+- `Gotenberg\Result::saveTo()` replaces a file only once the result is whole. A transfer cut short left a truncated PDF
+  in place of the former file, and a full disk did so without an error: the former file now stays as it was, nothing is
+  left beside it, and `ServiceUnavailable` or `InvalidRequest` is thrown.
+
 ## 0.2.1-alpha - 2026-12-18
 
 ### Changed

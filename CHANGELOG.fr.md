@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ac68acdd7c79f0f7b64390cfd34e14530546ceed79b115ed87275c866f5b5b42 -->
+<!-- phil-dev source-sha256=465606622b7e20dffde75068202a83a570580c36fb7334cc474dd8c11807412f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `phil/paged-media` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-29
+
+### Modifié
+
+- La documentation demande Gotenberg 9.13.0 au moins : avant, un document piégé pouvait faire appeler au serveur des
+  adresses de son choix. Mettez votre serveur à jour.
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Corrigé
+
+- `Gotenberg\Result::saveTo()` ne remplace un fichier qu'une fois le résultat entier. Un transfert coupé laissait un PDF
+  tronqué à la place de l'ancien fichier, et un disque plein le faisait sans erreur : l'ancien fichier reste maintenant
+  tel quel, rien ne traîne à côté, et `ServiceUnavailable` ou `InvalidRequest` est levée.
 
 ## 0.2.1-alpha - 2026-12-18
 
